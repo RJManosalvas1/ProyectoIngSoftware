@@ -3,8 +3,8 @@ Gestor de Tareas  MVC
 
 Enlaces del Proyecto
 
-Video: (https://youtu.be/3r-480xhhmc)
-Deployment:(https://proyecto-ing-software-k891.vercel.app/)
+Video: (https://youtu.be/-ejkCdR1KCQ)
+Deployment:(https://proyecto-ing-web-login-b96wwvdlr-rjmanosalvas1s-projects.vercel.app)
 
 ---
 
